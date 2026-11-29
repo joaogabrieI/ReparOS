@@ -1,5 +1,6 @@
 import { useDados } from '../data/contexto'
 import { api, apagarToken } from '../services/api'
+import icone from '../assets/icone-reparos.svg'
 
 // Encerra o token na API (se ainda valer) e volta para a tela de entrar.
 function sair(e) {
@@ -41,9 +42,7 @@ export default function Sidebar({ ativo, aberta = false }) {
   return (
     <nav id="menu-principal" className={`sidebar${aberta ? ' aberta' : ''}`} aria-label="Menu principal">
       <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '0 8px 18px' }}>
-        <span className="marca">
-          <i className="ph ph-wrench" aria-hidden="true" />
-        </span>
+        <img src={icone} alt="" width={32} height={32} style={{ flex: 'none', borderRadius: 8 }} />
         <div style={{ display: 'flex', flexDirection: 'column', lineHeight: 1.2, minWidth: 0 }}>
           <span className="truncar" style={{ fontWeight: 600, fontSize: 14.5 }}>
             {usuario?.assistencia?.nome ?? 'ReparOS'}

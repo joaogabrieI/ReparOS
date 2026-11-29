@@ -1,10 +1,13 @@
+import logo from '../assets/logo-reparos.svg'
+import icone from '../assets/icone-reparos.svg'
+
 // Moldura das telas de login e cadastro: painel da marca à esquerda e formulário à direita.
 export default function AcessoLayout({ titulo, children, largura = 380 }) {
   return (
     <div className="acesso">
       {/* No celular o painel da marca some e o formulário ocupa a tela (index.css). */}
       <div className="acesso-marca">
-        <Marca />
+        <img src={logo} alt="ReparOS, organize e fidelize" style={{ height: 96, width: 'auto', alignSelf: 'flex-start' }} />
         <div style={{ marginTop: 'auto', display: 'flex', flexDirection: 'column', gap: 18 }}>{titulo}</div>
         <div style={{ marginTop: 56, fontSize: 12, color: 'var(--color-neutral-600)' }}>© 2026 ReparOS</div>
       </div>
@@ -18,9 +21,7 @@ export default function AcessoLayout({ titulo, children, largura = 380 }) {
 export function Marca() {
   return (
     <div style={{ display: 'flex', alignItems: 'center', gap: 10 }}>
-      <span className="marca" style={{ width: 34, height: 34, fontSize: 18 }}>
-        <i className="ph ph-wrench" aria-hidden="true" />
-      </span>
+      <img src={icone} alt="" width={34} height={34} style={{ borderRadius: 8 }} />
       <span style={{ fontWeight: 600, fontSize: 16 }}>ReparOS</span>
     </div>
   )
