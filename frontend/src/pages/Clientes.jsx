@@ -100,8 +100,8 @@ export default function Clientes({ clienteId, novo }) {
         </button>
       }
     >
-      <div style={{ minHeight: '100%', display: 'grid', gridTemplateColumns: '400px minmax(0,1fr)' }}>
-        <div style={{ padding: '24px 20px 24px 28px', display: 'flex', flexDirection: 'column', gap: 14, borderRight: '1px solid var(--color-neutral-900)' }}>
+      <div className="grade-lateral" style={{ minHeight: '100%', display: 'grid', gridTemplateColumns: '400px minmax(0,1fr)' }}>
+        <div className="pagina clientes-lista" style={{ padding: '24px 20px 24px 28px', display: 'flex', flexDirection: 'column', gap: 14, borderRight: '1px solid var(--color-neutral-900)' }}>
           <div>
             <h1 className="pagina-titulo">Clientes</h1>
             <div className="pagina-subtitulo">{clientes ? `${clientes.length} cadastrados` : 'Carregando…'}</div>
@@ -212,12 +212,12 @@ function FichaCliente({ cliente, onEditar, onEquipamento }) {
   const { equipamentos } = cliente
 
   return (
-    <div style={{ padding: '24px 28px', display: 'flex', flexDirection: 'column', gap: 16, minWidth: 0 }}>
-      <div style={{ display: 'flex', alignItems: 'flex-start', gap: 16 }}>
+    <div className="pagina" style={{ padding: '24px 28px', display: 'flex', flexDirection: 'column', gap: 16, minWidth: 0 }}>
+      <div className="cabecalho-ficha" style={{ display: 'flex', alignItems: 'flex-start', gap: 16 }}>
         <span className="avatar" style={{ width: 56, height: 56, fontSize: 20 }}>
           {inicial(cliente.nome)}
         </span>
-        <div style={{ flex: 1, minWidth: 0 }}>
+        <div className="cabecalho-ficha-titulo" style={{ flex: 1, minWidth: 0 }}>
           <div style={{ fontSize: 26, fontWeight: 500, letterSpacing: '-0.02em' }}>{cliente.nome}</div>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '4px 18px', fontSize: 13.5, color: 'var(--color-neutral-400)', marginTop: 4 }}>
             <span style={{ display: 'flex', gap: 6, alignItems: 'center' }}>

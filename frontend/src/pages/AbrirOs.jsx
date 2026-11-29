@@ -205,7 +205,7 @@ export default function AbrirOs({ clienteInicial }) {
 
   return (
     <Layout ativo="nova" trilha="Abrir OS">
-      <div style={{ padding: '24px 28px', display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 340px', gap: 24 }}>
+      <div className="pagina grade-lateral" style={{ padding: '24px 28px', display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 340px', gap: 24 }}>
         <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
           <h1 className="pagina-titulo">Abrir ordem de serviço</h1>
 
@@ -386,7 +386,7 @@ export default function AbrirOs({ clienteInicial }) {
           </Etapa>
         </div>
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 12, paddingTop: 52 }}>
+        <div className="abrir-resumo" style={{ display: 'flex', flexDirection: 'column', gap: 12, paddingTop: 52 }}>
           <div className="painel painel-pad">
             <div style={{ fontWeight: 500 }}>Resumo da OS</div>
             <LinhaResumo rotulo="Número">

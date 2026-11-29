@@ -74,7 +74,7 @@ export default function BuscarOs({ minhas = false }) {
         </a>
       }
     >
-      <div style={{ padding: '24px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <div className="pagina" style={{ padding: '24px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
         <div>
           <h1 className="pagina-titulo">Buscar OS</h1>
           <div className="pagina-subtitulo">Todas as ordens, inclusive as entregues</div>

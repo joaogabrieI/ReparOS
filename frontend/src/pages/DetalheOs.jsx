@@ -358,7 +358,7 @@ function PainelRetirada({ ordem, endereco, atualizar, refAcao }) {
         {endereco ? ` em ${endereco}.` : '.'}
       </div>
       <ErroAcao acao={acao} />
-      <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
+      <div className="quebra-celular" style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
         <button className="btn btn-secondary" onClick={() => acao.rodar(() => abrirWhatsAppDaApi(ordem.id))}>
           <i className="ph ph-whatsapp-logo" />
           Confirmar horário
@@ -396,7 +396,7 @@ function PainelDiagnostico({ ordem, atualizar, refAcao }) {
         <ErroCampo erros={acao.erros.diagnostico} />
       </div>
       <ErroAcao acao={acao} campos={['diagnostico']} />
-      <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
+      <div className="quebra-celular" style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
         <button className="btn btn-secondary" onClick={() => setDiagnostico(ordem.diagnostico ?? '')}>
           Cancelar
         </button>
@@ -554,7 +554,7 @@ function PainelResposta({ ordem, onResponder, refAcao }) {
         <span>O cliente responde pelo WhatsApp, telefone ou na loja. Registre aqui a aprovação ou a recusa; a tela de acompanhamento dele é só para consulta.</span>
       </div>
       <ErroAcao acao={acao} />
-      <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
+      <div className="quebra-celular" style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
         {parada && (
           <button className="btn btn-ghost" style={{ marginRight: 'auto' }} onClick={cobrarResposta}>
             <i className="ph ph-whatsapp-logo" />
@@ -615,6 +615,7 @@ function PainelReparo({ ordem, atualizar, refAcao, enderecoCliente }) {
         {pecas.map((p, i) => (
           <div
             key={i}
+            className="quebra-celular linha-peca"
             style={{ display: 'flex', alignItems: 'center', gap: 12, padding: '7px 12px', borderRadius: 'var(--radius-md)', border: '1px solid var(--color-neutral-800)', fontSize: 13.5 }}
           >
             <label className="check" style={{ alignItems: 'center' }}>
@@ -654,7 +655,7 @@ function PainelReparo({ ordem, atualizar, refAcao, enderecoCliente }) {
         <CamposDevolucao id="r-dev" valor={devolucao} onChange={setDevolucao} erros={acao.erros} enderecoCliente={enderecoCliente} />
       </div>
       <ErroAcao acao={acao} campos={['servico_executado', 'pecas_trocadas', ...CAMPOS_DEVOLUCAO]} />
-      <div style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
+      <div className="quebra-celular" style={{ display: 'flex', justifyContent: 'flex-end', gap: 8 }}>
         <button className="btn btn-secondary" disabled={acao.enviando} onClick={() => acao.rodar(async () => atualizar(await salvar()))}>
           Salvar rascunho
         </button>
@@ -1720,8 +1721,8 @@ export default function DetalheOs({ id }) {
         </button>
       }
     >
-      <div className="so-tela" style={{ padding: '22px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
+      <div className="so-tela pagina" style={{ padding: '22px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+        <div className="cabecalho-ficha" style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
           <div
             style={{
               width: 52,
@@ -1737,7 +1738,7 @@ export default function DetalheOs({ id }) {
           >
             <i className={`ph ${iconeEquipamento(equipamento.tipo)}`} />
           </div>
-          <div style={{ flex: 1, minWidth: 0 }}>
+          <div className="cabecalho-ficha-titulo" style={{ flex: 1, minWidth: 0 }}>
             <div style={{ display: 'flex', alignItems: 'center', gap: 12, flexWrap: 'wrap' }}>
               <h1 style={{ margin: 0, fontFamily: 'inherit', fontSize: 26, fontWeight: 500, letterSpacing: '-0.02em', lineHeight: 1.2 }}>
                 {nomeEquipamento(equipamento)}
@@ -1784,7 +1785,7 @@ export default function DetalheOs({ id }) {
 
         <Etapas ordem={ordem} />
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 380px', gap: 16, alignItems: 'start' }}>
+        <div className="grade-lateral" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 380px', gap: 16, alignItems: 'start' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 14, minWidth: 0 }}>
             <div key={versao} style={{ display: 'contents' }}>
               {painel}

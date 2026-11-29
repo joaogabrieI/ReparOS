@@ -158,7 +158,7 @@ export default function Inicio() {
         </>
       }
     >
-      <div style={{ padding: '22px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <div className="pagina" style={{ padding: '22px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
         <div>
           <h1 className="pagina-titulo">
             {saudacao(agora)}
@@ -175,7 +175,7 @@ export default function Inicio() {
           </div>
         )}
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'repeat(4,minmax(0,1fr))', gap: 14 }}>
+        <div className="grade-totais" style={{ display: 'grid', gridTemplateColumns: 'repeat(4,minmax(0,1fr))', gap: 14 }}>
           <Indicador
             rotulo="OS pendentes"
             valor={p.pendentes}
@@ -205,7 +205,7 @@ export default function Inicio() {
           />
         </div>
 
-        <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 380px', gap: 16, alignItems: 'start' }}>
+        <div className="grade-lateral" style={{ display: 'grid', gridTemplateColumns: 'minmax(0,1fr) 380px', gap: 16, alignItems: 'start' }}>
           <div style={{ display: 'flex', flexDirection: 'column', gap: 16, minWidth: 0 }}>
             <div className="painel tabela">
               <div className="painel-cabecalho">

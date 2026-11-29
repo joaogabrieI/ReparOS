@@ -521,6 +521,44 @@ a.tabela-linha:hover {
     text-overflow: ellipsis;
     white-space: nowrap;
   }
+
+  /*
+   * Telas do técnico. As páginas montam o layout com estilo inline (desktop);
+   * as classes abaixo só existem para estas regras, por isso o !important.
+   */
+  .grade-lateral {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  .grade-totais {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .faixa-status {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)) !important;
+  }
+
+  .abrir-resumo {
+    padding-top: 0 !important;
+  }
+
+  .clientes-lista {
+    border-right: none !important;
+    border-bottom: 1px solid var(--color-neutral-900);
+  }
+
+  /* Cabeçalho do detalhe da OS e da ficha do cliente: os botões descem para a linha de baixo. */
+  .cabecalho-ficha {
+    flex-wrap: wrap;
+  }
+
+  .cabecalho-ficha-titulo {
+    flex-basis: calc(100% - 80px) !important;
+  }
+
+  .painel-cabecalho {
+    flex-wrap: wrap;
+  }
 }
 
 @media (max-width: 640px) {
@@ -543,6 +581,99 @@ a.tabela-linha:hover {
   /* 16 px evita o zoom automático do iPhone ao tocar no campo */
   .input {
     font-size: 16px;
+  }
+
+  .pagina {
+    padding: 16px !important;
+  }
+
+  .pagina-titulo {
+    font-size: 24px;
+  }
+
+  /* Barra superior: a busca ocupa o espaço da trilha e os botões ficam só com o ícone
+     (o texto continua no botão para leitores de tela). */
+  .topbar-acoes {
+    flex: 1;
+    min-width: 0;
+    justify-content: flex-end;
+  }
+
+  .topbar:has(.input-icone) .topbar-trilha {
+    display: none;
+  }
+
+  .topbar-acoes .input-icone {
+    width: auto !important;
+    flex: 1;
+    min-width: 0;
+  }
+
+  .topbar-acoes .btn:not(.btn-icon) {
+    font-size: 0;
+    gap: 0;
+    min-width: 34px;
+    padding-inline: 9px;
+  }
+
+  .topbar-acoes .btn i {
+    font-size: 18px;
+  }
+
+  /* Formulários e grades em uma coluna (os totais e o resumo por status ficam em duas). */
+  main [style*='grid-template-columns'],
+  .dialog [style*='grid-template-columns'] {
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  main [style*='grid-column'],
+  .dialog [style*='grid-column'] {
+    grid-column: auto !important;
+  }
+
+  main .grade-totais,
+  main .faixa-status {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  .quebra-celular {
+    flex-wrap: wrap;
+  }
+
+  /* Peça trocada no registro do reparo: a descrição fica na primeira linha. */
+  .linha-peca > :nth-child(2) {
+    flex-basis: calc(100% - 40px) !important;
+  }
+
+  /* Campos de data e outros com largura própria encolhem com a tela. */
+  main .input {
+    min-width: 0;
+  }
+
+  /* Tabelas viram cartões: sem cabeçalho, cada linha quebra seus campos. */
+  .tabela-cabecalho {
+    display: none !important;
+  }
+
+  .tabela-linha {
+    display: flex !important;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 12px !important;
+    padding: 12px 16px !important;
+  }
+
+  .tabela-linha > * {
+    min-width: 0;
+    max-width: 100%;
+    text-align: left !important;
+    justify-content: flex-start !important;
+  }
+
+  .dialog {
+    width: 100% !important;
+    max-height: calc(100dvh - 32px);
+    overflow-y: auto;
   }
 }
 

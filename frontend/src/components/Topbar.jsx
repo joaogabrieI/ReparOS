@@ -18,7 +18,7 @@ export default function Topbar({ trilha, menuAberto = false, onMenu, children })
       <span className="topbar-trilha" style={{ fontSize: 13, color: 'var(--color-neutral-500)' }}>
         {trilha}
       </span>
-      <div style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: 8 }}>{children}</div>
+      <div className="topbar-acoes" style={{ marginLeft: 'auto', display: 'flex', alignItems: 'center', gap: 8 }}>{children}</div>
     </header>
   )
 }

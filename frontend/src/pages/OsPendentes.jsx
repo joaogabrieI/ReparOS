@@ -87,7 +87,7 @@ export default function OsPendentes({ buscaInicial = '' }) {
         </>
       }
     >
-      <div style={{ padding: '20px 28px', display: 'flex', flexDirection: 'column', gap: 12 }}>
+      <div className="pagina" style={{ padding: '20px 28px', display: 'flex', flexDirection: 'column', gap: 12 }}>
         <div>
           <h1 className="pagina-titulo">OS pendentes</h1>
           <div className="pagina-subtitulo">
@@ -108,7 +108,7 @@ export default function OsPendentes({ buscaInicial = '' }) {
           </div>
         )}
 
-        <div style={{ display: 'grid', gridTemplateColumns: `repeat(${faixa.length},minmax(0,1fr))`, gap: 8 }}>
+        <div className="faixa-status" style={{ display: 'grid', gridTemplateColumns: `repeat(${faixa.length},minmax(0,1fr))`, gap: 8 }}>
           {faixa.map(({ status, n }) => (
             <div
               key={status}

@@ -71,7 +71,7 @@ export default function Atividades({ entidade = '', entidadeId = '' }) {
   if (usuario && !admin) {
     return (
       <Layout ativo="atividades" trilha="Atividades">
-        <div style={{ padding: '24px 28px' }} className="muted">
+        <div style={{ padding: '24px 28px' }} className="muted pagina">
           Só o administrador da assistência consulta o registro de atividade.
         </div>
       </Layout>
@@ -82,7 +82,7 @@ export default function Atividades({ entidade = '', entidadeId = '' }) {
 
   return (
     <Layout ativo="atividades" trilha="Atividades">
-      <div style={{ padding: '24px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
+      <div className="pagina" style={{ padding: '24px 28px', display: 'flex', flexDirection: 'column', gap: 16 }}>
         <div>
           <h1 className="pagina-titulo" style={{ margin: 0 }}>
             Registro de atividade
