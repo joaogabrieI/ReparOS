@@ -22,7 +22,7 @@ export const TERMOS_USO = {
       titulo: '1. Quem usa o ReparOS',
       paragrafos: [
         'O ReparOS é contratado pela assistência técnica. Cada assistência tem uma conta, com um ou mais usuários: administradores, que gerenciam a equipe e as configurações, e técnicos, que atendem as OS.',
-        'O cliente da assistência não tem conta. Ele acompanha o reparo pelo número da OS e responde ao orçamento pelo link que recebe no WhatsApp.',
+        'O cliente da assistência não tem conta. Ele recebe pelo WhatsApp o link e o número da OS e usa a página Acompanhar apenas para consultar o andamento, sem responder nada por ela. A aprovação ou a recusa do orçamento é feita diretamente com a assistência, pelo WhatsApp, por telefone ou pessoalmente, e um usuário da assistência registra a resposta no sistema.',
       ],
     },
     {
@@ -55,7 +55,7 @@ export const TERMOS_USO = {
     {
       titulo: '5. Mensagens pelo WhatsApp',
       paragrafos: [
-        'O botão "Enviar WhatsApp" abre uma conversa com a mensagem pronta; quem envia é o técnico, pela conta de WhatsApp da assistência. O uso do WhatsApp segue os termos da Meta, e a assistência responde pelas mensagens que envia.',
+        'O botão "Enviar WhatsApp" abre uma conversa com a mensagem pronta; quem revisa e envia é o usuário da assistência, pela conta de WhatsApp dela. O sistema não envia mensagens automáticas. O uso do WhatsApp segue os termos da Meta, e a assistência responde pelas mensagens que envia.',
       ],
     },
     {
@@ -73,7 +73,7 @@ export const TERMOS_USO = {
     {
       titulo: '8. Cancelamento e seus dados',
       paragrafos: [
-        'A assistência pode cancelar a assinatura quando quiser. Antes do cancelamento, o administrador pode exportar os dados da assistência e pedir a exclusão definitiva deles, ressalvados os registros que a lei manda guardar, como os registros de acesso por 6 meses (Marco Civil da Internet, art. 15).',
+        'A assistência pode cancelar a assinatura quando quiser e pedir a exclusão definitiva dos seus dados, ressalvados os registros que a lei manda guardar, como os registros de acesso por 6 meses (Marco Civil da Internet, art. 15).',
       ],
     },
     {
@@ -133,7 +133,7 @@ export const POLITICA_PRIVACIDADE = {
     {
       titulo: '4. Com quem compartilhamos',
       paragrafos: [
-        'Os dados não são vendidos nem cedidos. Cada assistência vê apenas os dados dela. Os dados ficam no servidor de hospedagem contratado pelo ReparOS. As mensagens ao cliente são enviadas pelo técnico, pelo WhatsApp da assistência, e seguem a política de privacidade da Meta. Podemos fornecer dados a autoridades quando houver ordem judicial ou obrigação legal.',
+        'Os dados não são vendidos nem cedidos. Cada assistência vê apenas os dados dela. Os dados ficam no servidor de hospedagem contratado pelo ReparOS. As mensagens ao cliente são enviadas pelo usuário da assistência, pelo WhatsApp da assistência, e seguem a política de privacidade da Meta. Podemos fornecer dados a autoridades quando houver ordem judicial ou obrigação legal.',
       ],
     },
     {
@@ -141,7 +141,7 @@ export const POLITICA_PRIVACIDADE = {
       itens: [
         'Dados da conta e dos usuários: enquanto a assinatura estiver ativa. Usuários desativados ficam guardados para manter a autoria do registro de atividade.',
         'Registros de acesso: 6 meses, depois apagados.',
-        'OS encerradas: pelo prazo necessário para a garantia e a defesa da assistência; depois disso, os dados pessoais do cliente podem ser anonimizados, mantendo só os dados do serviço.',
+        'OS encerradas: pelo prazo necessário para a garantia e a defesa da assistência.',
         'Cópias de segurança: 30 dias.',
         'Aceites destes documentos: enquanto a conta existir, como prova do consentimento.',
       ],
@@ -161,7 +161,7 @@ export const POLITICA_PRIVACIDADE = {
       itens: [
         'confirmação de que tratamos seus dados e acesso a eles;',
         'correção de dados incompletos, inexatos ou desatualizados;',
-        'anonimização, bloqueio ou eliminação de dados desnecessários ou tratados em desacordo com a lei;',
+        'bloqueio ou eliminação de dados desnecessários ou tratados em desacordo com a lei;',
         'portabilidade dos dados e informação sobre com quem eles foram compartilhados;',
         'revisão do consentimento, quando ele for a base do tratamento.',
       ],
